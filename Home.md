@@ -76,17 +76,17 @@
 ## Видео обзоры по теме стиков и работы с ними
 
 > [!TIP]
-> Настоятельно не рекомендую следовать пошагово этим обзорам, они устаревают за 1-2 недели! Буквально с выходом нового релиза/обновления вносятся глобальные изменения в конфигурации и способы настроек. Поэтому я рекомендую включать голову и читать только актуальную документацию к соответствующему софту, а ссылки на видео я даю исключительно для общего ознокомления с использованием и понимания принципов настройки Zigbee оборудования.
+> Настоятельно не рекомендую следовать пошагово этим обзорам, они устаревают за 1-2 недели! Буквально с выходом нового релиза/обновления вносятся глобальные изменения в конфигурации и способы настроек. Поэтому я рекомендую включать голову и читать только актуальную документацию к соответствующему софту, а ссылки на видео я даю исключительно для общего ознакомления с использованием и понимания принципов настройки Zigbee оборудования.
 
-* [Home Assistant - Mosquitto broker, Zigbee2mqtt, MQTT - октябрь 2023](https://youtu.be/fEu_V1pkjGo)
-* [Первичная настройка Zigbee стика и zigbee2mqtt под Mac OS и Linux](https://youtu.be/gq06xuLpd3Q)
-* [Какой Zigbee стик выбрать вместо CC2531 - CC2538 или СС2652 ?](https://youtu.be/lfaabdJuS5c)
-* [Сколько устройств можно подключить на Zigbee стик RF-Star CC2652P в zigbee2mqtt](https://youtu.be/vhDZYdSpEH4)
-* [ZigStar GW Multitool - приложение для прошивки и очистки NVRAM Zigbee стиков CC2538+СС2592 и CC2652](https://youtu.be/o8u1tMEa9lA)
+* [Home Assistant - Mosquitto broker, Zigbee2mqtt, MQTT - октябрь 2023](https://www.youtube.com/watch?v=fEu_V1pkjGo&pp)
+* [Первичная настройка Zigbee стика и zigbee2mqtt под Mac OS и Linux](https://www.youtube.com/watch?v=gq06xuLpd3Q&t)
+* [Какой Zigbee стик выбрать вместо CC2531 - CC2538 или СС2652 ?](https://www.youtube.com/watch?v=AIkj3gRJI4E&pp)
+* [Сколько устройств можно подключить на Zigbee стик RF-Star CC2652P в zigbee2mqtt](https://www.youtube.com/watch?v=vhDZYdSpEH4&pp)
+* [ZigStar GW Multitool - приложение для прошивки и очистки NVRAM Zigbee стиков CC2538+СС2592 и CC2652](https://www.youtube.com/watch?v=o8u1tMEa9lA&pp)
 
 ## Где обсудить и купить
 
-[![DIY&Zi](https://img.shields.io/badge/Telegram-2CA5E0?logo=Telegram&logoColor=2CA5E0&labelColor=white&color=2CA5E0)](https://t.me/Novgorod_DIYZi) <sup>**- Купить сделаные мной DIY Zigbee устройства**</sup>
+[![DIY&Zi](https://img.shields.io/badge/Telegram-2CA5E0?logo=Telegram&logoColor=2CA5E0&labelColor=white&color=2CA5E0)](https://t.me/Novgorod_DIYZi) <sup>**- Купить сделанные мной DIY Zigbee устройства**</sup>
 
 [![ZigБазар](https://img.shields.io/badge/Zigбазар-FF0000?logo=zigbee&logoColor=FF0000&labelColor=white&color=FF0000)](https://t.me/zigbazar) <sup>**- Купить другие DIY Zigbee устройства**</sup>
 
