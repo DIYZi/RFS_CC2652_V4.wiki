@@ -60,7 +60,10 @@
 
 ![chips](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/chips.jpg)
 
-![ZGW_RFS_P2](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_RFS_P2.jpg)![ZGW_RFS_P4](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_RFS_P4.jpg)![ZGW_EBYTE_E72](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_EBYTE_E72.jpg)
+![ZGW_RFS_P2](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_RFS_P2.jpg)
+![ZGW_RFS_P4](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_RFS_P4.jpg)
+![ZGW_EBYTE_E72](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_EBYTE_E72.jpg)
+
 примеры цепочки действий для прошивки модуля RF-BM-2652P2/RF-BM-2652P4/E72-2G4M20S1E
 
 ## Как сделать из стика ROUTER
