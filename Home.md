@@ -71,6 +71,7 @@
 При смене штатной прошивки координатора в данном стике на прошивку роутера его можно будет использовать для расширения покрытия вашей сети Zigbee. (прошивки роутера можно найти [***здесь***](https://github.com/Koenkk/Z-Stack-firmware/tree/master/router/Z-Stack_3.x.0/bin))
 
 ![ZGW_RFS_P2_ROUTER](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_RFS_P2_ROUTER.jpg)
+
 пример цепочки действий для прошивки стика V4 с модулем RF-BM-2652P2 в ROUTER
 
 ## Видео обзоры по теме стиков и работы с ними
