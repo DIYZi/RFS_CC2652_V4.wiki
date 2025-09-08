@@ -29,6 +29,7 @@
 Установка и настройка Zigbee2mqtt описаны подробно у разработчика на его сайте [zigbee2mqtt.io](https://www.zigbee2mqtt.io/guide/installation/)
 
 ![z2m](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/z2m.jpg)
+
 после установки Zigbee2mqtt в его веб потребуется прописать настройки как на скрине выше
 
 ## Замена или обновление Firmware в стике
@@ -51,6 +52,7 @@
 > при прошивке стика в нем стирается память NVRAM, в которой находится настроечные данные о созданной этим координатором сети и подключенных к нему устройствах! Если требуется сохранить эти данные, то делаем предварительно BACKUP NVRAM  с помощью программы [***GW Multi tool***](https://github.com/xyzroe/ZigStarGW-MT/releases).
 
 ![ZGW_NVRAM](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_NVRAM.jpg)
+
 цепочка действий при очистке NVRAM стика V4
 
 > [!WARNING]
