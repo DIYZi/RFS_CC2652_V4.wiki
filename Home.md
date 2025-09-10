@@ -6,7 +6,7 @@
 
 Моя версия стика V4.1, является одной из многочисленных реализаций его разработки.
 
-Мой релиз ничем не хуже и не лучше версии V4 от Egony, просто я сделал свой. Для всех кто желает самостоятельно изготовить этот стик - [схема/Gerber/BOM](https://github.com/DIYZi/RFS_CC2652_V4/tree/main/files)
+Мой релиз ничем не хуже и не лучше версии V4 от Egony, просто я сделал свой.
 
 ![PCB](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/PCB.jpg)
 
@@ -89,6 +89,12 @@
 * [Какой Zigbee стик выбрать вместо CC2531 - CC2538 или СС2652 ?](https://www.youtube.com/watch?v=AIkj3gRJI4E&pp)
 * [Сколько устройств можно подключить на Zigbee стик RF-Star CC2652P в zigbee2mqtt](https://www.youtube.com/watch?v=vhDZYdSpEH4&pp)
 * [ZigStar GW Multitool - приложение для прошивки и очистки NVRAM Zigbee стиков CC2538+СС2592 и CC2652](https://www.youtube.com/watch?v=o8u1tMEa9lA&pp)
+
+## Вся техническая документация
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/RFS_CC2652_V4/tree/main/files) <sup>**- Gerber/BOM/Schematic для всех кто желает самостоятельно изготовить этот устройство**</sup>
+
+[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/v4_stick_rf-bm-2652p2) <sup>**- Full open source project on EasyEDA**</sup>
 
 ## Где обсудить и купить
 
