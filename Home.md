@@ -41,9 +41,9 @@
 Актуальные версии прошивок:
 
 * прошивки от разработчика Zigbee2mqtt  [***Koenkk***](https://github.com/Koenkk) размещены у него на [***Github***](https://github.com/Koenkk/Z-Stack-firmware/releases)
-  1. релиз для модуля RFStar с чипом CC2652P1 называется [***CC1352P2_CC2652P_launchpad_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P2_CC2652P_launchpad_coordinator_20240710.zip)
-  2. релиз для модуля RFStar с чипом CC2652P7 называется [***cc1352P7_coordinator_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P7_coordinator_20240710.zip)
-  3. релиз для модуля Ebyte E72 называется [***CC1352P2_CC2652P_other_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P2_CC2652P_other_coordinator_20240710.zip)
+  1. релиз для модуля RFStar с чипом CC2652P1 называется [***CC1352P2_CC2652P_launchpad_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases/download/Z-Stack_3.x.0_coordinator_20250321/CC1352P2_CC2652P_launchpad_coordinator_20250321.zip)
+  2. релиз для модуля RFStar с чипом CC2652P7 называется [***cc1352P7_coordinator_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases/download/Z-Stack_3.x.0_coordinator_20250321/CC1352P7_coordinator_20250321.zip)
+  3. релиз для модуля Ebyte E72 называется [***CC1352P2_CC2652P_other_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases/download/Z-Stack_3.x.0_coordinator_20250321/CC1352P2_CC2652P_other_coordinator_20250321.zip)
 * прошивки от разработчика Egony находятся на его Github
   1. релиз для модуля RFStar с чипом CC2652P1 [***модуль RFS***](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware)
   2. релиз для модуля Ebyte E72 [***модуль E72***](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware)
