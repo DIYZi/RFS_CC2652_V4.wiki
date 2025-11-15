@@ -41,9 +41,9 @@
 Актуальные версии прошивок:
 
 * прошивки от разработчика Zigbee2mqtt  [***Koenkk***](https://github.com/Koenkk) размещены у него на [***Github***](https://github.com/Koenkk/Z-Stack-firmware/releases)
-  1. релиз для модуля RFStar с чипом CC2652P1 называется [***CC1352P2_CC2652P_launchpad_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases/download/Z-Stack_3.x.0_coordinator_20250321/CC1352P2_CC2652P_launchpad_coordinator_20250321.zip)
-  2. релиз для модуля RFStar с чипом CC2652P7 называется [***cc1352P7_coordinator_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases/download/Z-Stack_3.x.0_coordinator_20250321/CC1352P7_coordinator_20250321.zip)
-  3. релиз для модуля Ebyte E72 называется [***CC1352P2_CC2652P_other_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases/download/Z-Stack_3.x.0_coordinator_20250321/CC1352P2_CC2652P_other_coordinator_20250321.zip)
+  1. релиз для модуля RFStar с чипом CC2652P1 называется [***CC1352P2_CC2652P_launchpad_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases)
+  2. релиз для модуля RFStar с чипом CC2652P7 называется [***cc1352P7_coordinator_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases)
+  3. релиз для модуля Ebyte E72 называется [***CC1352P2_CC2652P_other_*.zip***](https://github.com/Koenkk/Z-Stack-firmware/releases)
 * прошивки от разработчика Egony находятся на его Github
   1. релиз для модуля RFStar с чипом CC2652P1 [***модуль RFS***](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware)
   2. релиз для модуля Ebyte E72 [***модуль E72***](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware)
@@ -73,7 +73,7 @@
 > [!TIP]
 > для питания стика в режиме роутера требуется любой блок питания/зарядка с USB2.0 с выдающий только напряжением DC 5v и током до 2А.
 
-При смене штатной прошивки координатора в данном стике на прошивку роутера его можно будет использовать для расширения покрытия вашей сети Zigbee. (прошивки роутера можно найти [***здесь***](https://github.com/Koenkk/Z-Stack-firmware/tree/master/router/Z-Stack_3.x.0/bin))
+При смене штатной прошивки координатора в данном стике на прошивку роутера его можно будет использовать для расширения покрытия вашей сети Zigbee. (прошивки роутера можно найти [***здесь***](https://github.com/Koenkk/Z-Stack-firmware/releases))
 
 ![ZGW_RFS_P2_ROUTER](https://github.com/DIYZi/RFS_CC2652_V4/blob/main/images/ZGW_RFS_P2_ROUTER.jpg)
 
